@@ -187,6 +187,7 @@
           StdOutEncoding="utf-8"
           StdErrEncoding="utf-8"
           UseCommandProcessor="false"
+          IgnoreStandardErrorWarningFormat="true"
           />
     <WriteLinesToFile File="$(_ZVcpkgTLogFileLocation)"
                       Lines="@(_ZVcpkgInstallManifestDependenciesInputs -> '^%(Identity)')"
